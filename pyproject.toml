@@ -1,0 +1,22 @@
+[project]
+name = "travel-planner-with-adk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "CapJ99X0D", email = "jayeshntl2708@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "geopy>=2.5.0",
+    "google-adk>=2.7.0",
+    "python-dotenv>=1.2.2",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+travel-planner-with-adk = "travel_planner_with_adk:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
